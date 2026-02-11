@@ -1,0 +1,171 @@
+.admin-dashboard {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+/* HEADER */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e293b;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+}
+
+.admin-header button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.admin-header button:hover {
+  background: #dc2626;
+}
+
+/* NOTIFICATIONS */
+.notification-section {
+  margin-top: 20px;
+}
+
+.notification-card {
+  background: white;
+  padding: 10px 15px;
+  border-left: 5px solid #3b82f6;
+  margin-bottom: 8px;
+  border-radius: 5px;
+}
+
+/* BUTTON */
+.toggle-btn {
+  margin: 20px 0;
+  padding: 10px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.toggle-btn:hover {
+  background: #1d4ed8;
+}
+
+/* TABLE CARD */
+.table-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.table-card h2 {
+  margin-bottom: 15px;
+  color: #1e293b;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #1e293b;
+  color: white;
+}
+
+th, td {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+tbody tr:hover {
+  background: #e5edff;
+}
+
+/* STATUS BADGES */
+.badge {
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+}
+
+.badge.pending {
+  background: #f59e0b;
+}
+
+.badge.in\ review {
+  background: #3b82f6;
+}
+
+.badge.resolved {
+  background: #16a34a;
+}
+
+/* TEXTAREA */
+textarea {
+  width: 150px;
+  height: 60px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* SELECT */
+select {
+  padding: 6px;
+  border-radius: 5px;
+}
+
+/* BUTTONS */
+button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.approve-btn {
+  background: #22c55e;
+  color: white;
+  margin-right: 5px;
+}
+
+.reject-btn {
+  background: #ef4444;
+  color: white;
+}
+
+table button {
+  background: #2563eb;
+  color: white;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  th, td {
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  textarea {
+    width: 100px;
+  }
+}
